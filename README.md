@@ -20,7 +20,10 @@ Building scalable applications, exploring new technologies, and turning ideas in
 <a href="https://leetcode.com/u/kalramunishwar/">
   <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
-![Profile views](http://localhost:4000/b/deeBq_AyVU.svg)
+
+<a href="https://github.com/Munishwar001">
+  <img src="http://localhost:4000/b/deeBq_AyVU.svg" alt="Profile views" />
+</a>
 </div>
 
 ---
