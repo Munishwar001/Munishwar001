@@ -169,4 +169,6 @@ I'm always open to discussing technology, collaborating on interesting projects,
 
 *Keep Building. Keep Learning. Keep Growing.*
 
-</div>
+</div>  
+![Profile views](http://localhost:4000/b/deeBq_AyVU.svg)
+
