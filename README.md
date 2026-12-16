@@ -3,7 +3,6 @@
 
 <div align="center">
 
-<img src="https://github.com/Munishwar001/Munishwar001/blob/main/Screenshot%20(97).png" width="100%" alt="Munishwar Banner"/>
 
 # Hey, I'm Munishwar Kalra 👋
 
