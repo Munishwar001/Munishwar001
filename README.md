@@ -1,53 +1,173 @@
-![logo](https://github.com/Munishwar001/Munishwar001/blob/main/Screenshot%20(97).png)
-<h1>Welcome to my GitHub!</h1>
-<p>I'm Munishwar, a Full Stack Developer at WottaCore Digital Solutions, building scalable web applications.</p>
-<h2>🚀 Languages and Tools I Use</h2>
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="42"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="42"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="42"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="42"/>
-</p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Munishwar001&" alt="Munishwar001" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Munishwar001&show_icons=true&locale=en&layout=compact" alt="Munishwar001" /></p>
-<h2>✒️ Recent Posts</h2>
-<div>
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" alt="c" width="100" height="100" />
-<img src="https://assets.leetcode.com/static_assets/others/2550.gif" alt="c" width="100" height="100" />
- <img src="https://assets.leetcode.com/static_assets/others/50.gif" alt="c" width="100" height="100" /> 
-<img src="https://assets.leetcode.com/static_assets/others/25100.gif" alt="c" width="100" height="100" />
-  </div>
-<ul>
-<li>
-  <a target="_blank" href="https://leetcode.com/u/kalramunishwar/" 
-     style="display: inline-block; text-decoration: none;">
-    <button style="padding: 10px 20px; font-size: 16px; color: white; background-color: #4CAF50; border: none; border-radius: 5px; cursor: pointer; transition: background-color 0.3s ease;">
-      Measure my growth
-    </button>
-  </a>
-</li>
- <hr/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Munishwar001/Munishwar001/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Munishwar001/Munishwar001/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Munishwar001/Munishwar001/output/github-snake.svg" />
-</picture>
 
-<h2>⚡️ Where to find me</h2>
-<p><a target="_blank" href="https://www.linkedin.com/in/www.linkedin.com/in/munishwar-kalra-751641232" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
-<a target="_blank" href="https://www.instagram.com/kalramunishwar" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=Munishwar001&show_icons=true&locale=en" alt="Munishwar001" /></p>
+<!-- ========== HERO SECTION ========== -->
+
+<div align="center">
+
+<img src="https://github.com/Munishwar001/Munishwar001/blob/main/Screenshot%20(97).png" width="100%" alt="Munishwar Banner"/>
+
+# Hey, I'm Munishwar Kalra 👋
+
+### Full Stack Developer | Software Engineer | Problem Solver
+
+Building scalable applications, exploring new technologies, and turning ideas into reality.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/munishwar-kalra-751641232">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Munishwar001">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/kalramunishwar/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a passionate **Full Stack Developer** currently working at **WottaCore Digital Solutions**.
+
+I enjoy designing and developing scalable web applications, building robust backend systems, and exploring technologies that solve real-world problems.
+
+- 💼 Currently working as a Full Stack Developer.
+- 🚀 Building scalable and maintainable web applications.
+- ⚙️ Experienced in .NET, Node.js, React, Angular and SQL.
+- 🧠 Exploring Artificial Intelligence, NLP and LLM applications.
+- 💡 Interested in system design, backend engineering and problem-solving.
+- 🎯 Always learning, building and improving.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,cs" />
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,angular,tailwind,vite" />
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" />
+</p>
+
+### 🗄️ Databases & Caching
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,supabase" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode,visualstudio,docker" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. YaarLang – Hinglish Programming Language
+
+A toy programming language that allows developers to write code using Hinglish keywords.
+
+- Built a Lexer, Parser, AST and JavaScript Code Generator.
+- Developed a VS Code extension and online playground.
+- Designed to make programming more accessible.
+
+🔗 [Website](https://yaarlang.vercel.app) | [GitHub Repository](https://github.com/Munishwar001/yaarlang-the-future-of-code)
+
+### 2. WhatsApp Clone
+
+A real-time messaging application built using the MERN stack.
+
+- Real-time communication using Socket.IO.
+- Authentication and user management.
+- MongoDB integration and REST APIs.
+
+### 3. Court Signature Management System
+
+A document automation platform for managing court signatures and generating certificates.
+
+- Multiple user roles: Admin, Officer and Reader.
+- Bulk Excel uploads and document processing.
+- Automated DOCX and PDF generation.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Munishwar001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Munishwar001&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Munishwar001&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🧩 LeetCode Journey
+
+<div align="center">
+
+<a href="https://leetcode.com/u/kalramunishwar/">
+<img src="https://leetcard.jacoblin.cool/kalramunishwar?theme=dark&font=Baloo&ext=heatmap" width="90%" alt="LeetCode Stats"/>
+</a>
+
+**Consistency is the key to mastery.**
+
+</div>
+
+---
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Munishwar001/Munishwar001/output/github-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to discussing technology, collaborating on interesting projects, and connecting with fellow developers.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/munishwar-kalra-751641232">
+<img src="https://img.shields.io/badge/LinkedIn-Munishwar_Kalra-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://www.instagram.com/kalramunishwar">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://github.com/Munishwar001">
+<img src="https://img.shields.io/badge/GitHub-Munishwar001-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+### ⭐ Thanks for visiting my profile!
+
+*Keep Building. Keep Learning. Keep Growing.*
+
+</div>
