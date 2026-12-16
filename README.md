@@ -1,7 +1,5 @@
 
 <!-- ========== HERO SECTION ========== -->
-![Profile views](http://localhost:4000/b/deeBq_AyVU.svg)
-
 <div align="center">
 
 
